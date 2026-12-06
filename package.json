@@ -17,11 +17,7 @@
     "lint": "eslint src/**/*.{js,jsx,ts,tsx} --fix"
   },
   "dependencies": {
-    "@eslint/js": "^10.0.0",
     "bulma": "^1.0.2",
-    "eslint": "^10.0.0",
-    "eslint-plugin-prettier": "^5.2.1",
-    "eslint-plugin-react": "^7.35.2",
     "gatsby": "^5.13.7",
     "gatsby-plugin-google-gtag": "^5.13.1",
     "gatsby-plugin-image": "^3.13.1",
@@ -31,19 +27,25 @@
     "gatsby-plugin-sitemap": "^6.13.1",
     "gatsby-source-filesystem": "^5.13.1",
     "gatsby-transformer-sharp": "^5.13.1",
-    "globals": "^17.0.0",
+    "lodash": "^4.17.21",
     "preact": "^10.23.2",
     "preact-render-to-string": "^6.5.10",
     "react": "^19.0.0",
     "react-barcode": "^1.5.3",
     "react-bulma-components": "^4.1.0",
-    "react-dom": "^19.0.0",
-    "typescript-eslint": "^8.4.0"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/lodash": "^4.14.202",
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^6.0.0"
+    "eslint": "^10.0.0",
+    "eslint-plugin-prettier": "^5.2.1",
+    "eslint-plugin-react": "^7.35.2",
+    "globals": "^17.0.0",
+    "typescript": "^6.0.0",
+    "typescript-eslint": "^8.4.0"
   }
 }
