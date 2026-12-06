@@ -6,5 +6,24 @@
   ],
   "postUpdateOptions": [
     "npmDedupe"
+  ],
+  "prConcurrentLimit": 3,
+  "semanticCommits": true,
+  "packageRules": [
+    {
+      "groupName": "gatsby",
+      "matchPackagePatterns": [
+        "^gatsby"
+      ],
+      "automerge": false
+    },
+    {
+      "groupName": "react and preact",
+      "matchPackagePatterns": [
+        "^react$",
+        "^preact"
+      ],
+      "automerge": false
+    }
   ]
 }
