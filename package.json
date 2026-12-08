@@ -37,7 +37,7 @@
     "@types/react": "^19.0.0",
     "eslint": "^9.0.0",
     "eslint-plugin-react": "^7.33.0",
-    "globals": "^14.0.0",
+    "globals": "^17.0.0",
     "typescript": "^6.0.0",
     "typescript-eslint": "^7.0.0"
   }
