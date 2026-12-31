@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "gatsby";
 import Barcode from "react-barcode";
 
 import Layout from "../components/Layout";
@@ -25,7 +26,24 @@ const UsingTypescript: React.FC = () => {
     
     return (
       <Layout>
-        <Barcode value={barcode}></Barcode>
+        <section className="section">
+          <div className="container is-max-desktop">
+            <div className="mb-6">
+              <h1 className="title is-2">Escape from Lidl</h1>
+              <p className="subtitle">Your Lidl exit barcode is ready below.</p>
+            </div>
+            <div className="box has-text-centered">
+              <h2 className="title is-4">Your exit barcode</h2>
+              <p className="mb-4">Show this barcode at the exit.</p>
+              <div style={{ overflowX: "auto" }}>
+                <Barcode value={barcode}></Barcode>
+              </div>
+            </div>
+            <Link className="button is-link is-light" to="/">
+              Back to card selection
+            </Link>
+          </div>
+        </section>
       </Layout>
     );
   };
