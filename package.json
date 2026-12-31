@@ -13,7 +13,7 @@
     "build": "gatsby build",
     "serve": "gatsby serve",
     "clean": "gatsby clean",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
     "lint": "eslint src/**/*.{js,jsx,ts,tsx} --fix",
     "lint:check": "eslint src/**/*.{js,jsx,ts,tsx}"
   },
@@ -36,10 +36,11 @@
     "@eslint/js": "^10.0.0",
     "@types/lodash": "^4.14.202",
     "@types/react": "^19.0.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "eslint": "^10.0.0",
     "eslint-plugin-react": "^7.33.0",
     "globals": "^17.0.0",
-    "typescript": "^7.0.0",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.0.0"
   }
 }
